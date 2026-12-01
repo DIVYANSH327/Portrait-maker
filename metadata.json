@@ -1,0 +1,6 @@
+{
+  "name": "Living ASCII Portrait",
+  "description": "An interactive monochrome ASCII portrait animation with circular subject isolation, sweep-in reveal, breathing shimmer, and cursor ripple physics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
